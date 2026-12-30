@@ -1,0 +1,10 @@
+
+# 資料庫和備份，可能包含個資
+# *.sqlite3
+
+# 本機帳號密碼
+ch3_12/local_secrets.py
+
+# Python 暫存
+__pycache__/
+*.py[cod]
